@@ -1,0 +1,21 @@
+{
+  "name": "idempotent-payment-webhooks",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Educational simulation: a webhook receiver for a fictional payment provider designed to handle duplicate, reordered, replayed, forged and partially failed deliveries.",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "demo": "node src/demo.ts",
+    "start": "node src/server.ts",
+    "simulate": "node src/simulator.ts",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
